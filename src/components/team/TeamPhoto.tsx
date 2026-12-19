@@ -3,8 +3,9 @@
 import Image from "next/image";
 import { useState } from "react";
 import type { TeamMember } from "@/content/team";
+import { YGELogoArt } from "@/components/global/YGELogoArt";
 
-function memberInitials(member: TeamMember) {
+export function memberInitials(member: TeamMember) {
   if (member.initials) return member.initials;
   if (!member.name) return null;
 
@@ -22,13 +23,21 @@ interface TeamPhotoProps {
   priority?: boolean;
   sizes?: string;
   className?: string;
+  /** Let leaves drift from the emblem on the monogram portrait. */
+  leaves?: boolean;
 }
 
+/**
+ * A member portrait. Until a photo is added in content/team.ts, it shows the
+ * member's monogram over the YGE emblem; a photo replaces it with no other
+ * change.
+ */
 export default function TeamPhoto({
   member,
   priority = false,
   sizes = "(max-width: 560px) 92vw, (max-width: 1024px) 44vw, 260px",
   className = "",
+  leaves = false,
 }: TeamPhotoProps) {
   const [failedPhoto, setFailedPhoto] = useState<string | null>(null);
   const failed = failedPhoto === member.photo;
@@ -37,7 +46,7 @@ export default function TeamPhoto({
   const initials = memberInitials(member);
 
   return (
-    <div className={`team-photo ${className}`}>
+    <div className={`team-photo ${className}`.trim()}>
       {showPhoto ? (
         <Image
           src={member.photo as string}
@@ -55,20 +64,14 @@ export default function TeamPhoto({
           }}
         />
       ) : (
-        <div className="team-photo-fallback">
-          <svg viewBox="0 0 220 260" aria-hidden="true">
-            <path d="M-20 48c46-37 86 26 135-2s81-19 126 15" />
-            <path d="M-18 66c48-37 85 27 134-1s82-20 127 14" />
-            <path d="M-20 84c46-36 86 27 135-1s81-20 126 14" />
-            <path d="M-18 102c48-36 85 27 134 0s82-20 127 13" />
-            <path d="M-20 120c46-35 86 28 135 0s81-20 126 13" />
-            <path
-              className="team-photo-leaf"
-              d="M110 197c-2-30 7-54 32-75-2 31-11 55-32 75Zm0 0c-13-23-30-37-50-43 6 23 23 39 50 43Zm0 0v31"
-            />
-          </svg>
-          <strong>{initials ?? "PROFILE PENDING"}</strong>
-          {initials && <span>Portrait pending</span>}
+        <div className="team-monogram" aria-hidden="true">
+          <span className="team-monogram-flood" />
+          <YGELogoArt
+            variant="emblem"
+            falling={leaves}
+            className="team-monogram-emblem"
+          />
+          <strong>{initials ?? "YGE"}</strong>
         </div>
       )}
     </div>

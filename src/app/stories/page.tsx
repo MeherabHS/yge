@@ -6,7 +6,7 @@ import { getFeaturedStory, stories } from "@/content/stories";
 import "./stories.css";
 
 export const metadata: Metadata = {
-  title: "Stories & Field Notes — Youth for a Green Earth",
+  title: "Stories & Field Notes | Youth for a Green Earth",
   description:
     "Impact stories, field notes, campaign updates and announcements from Youth for a Green Earth.",
 };

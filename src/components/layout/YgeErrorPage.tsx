@@ -12,7 +12,6 @@ interface YgeErrorPageProps extends ErrorPageContent {
 
 export default function YgeErrorPage({
   status,
-  eyebrow,
   title,
   message,
   onRetry,
@@ -22,7 +21,7 @@ export default function YgeErrorPage({
     <div
       className={`yge-error-shell${standalone ? " yge-error-standalone" : ""}`}
     >
-      {standalone && <YGELogo priority className="yge-error-emergency-brand" />}
+      {standalone && <YGELogo className="yge-error-emergency-brand" />}
 
       <section className="yge-error-page" aria-labelledby="error-page-title">
         <div className="container-yge yge-error-container">
@@ -31,7 +30,6 @@ export default function YgeErrorPage({
           </div>
 
           <div className="yge-error-copy">
-            <p className="yge-error-eyebrow">{eyebrow}</p>
             <h1 id="error-page-title">{title}</h1>
             <p className="yge-error-message">{message}</p>
 

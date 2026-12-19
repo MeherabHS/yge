@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
 import { ArrowRight, CalendarDays, MapPin } from "lucide-react";
 import type { YGEEvent } from "@/types";
 import { formatEventDate } from "@/content/events";
@@ -22,16 +21,8 @@ export default function FeaturedEvent({ event }: { event: YGEEvent }) {
     <section className="work-featured" aria-labelledby="featured-event-title">
       <HalftonePattern />
       <div className="work-shell">
-        <p className="work-featured-label">
-          Featured event <span aria-hidden="true">·</span> 2026
-        </p>
         <div className="work-featured-grid">
-          <motion.div
-            className="featured-poster-frame"
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
-          >
+          <div className="featured-poster-frame">
             <PaperTexture />
             <TapeStrip />
             <div className="featured-poster-image">
@@ -45,13 +36,8 @@ export default function FeaturedEvent({ event }: { event: YGEEvent }) {
                 style={{ objectFit: "contain" }}
               />
             </div>
-          </motion.div>
-          <motion.article
-            className="featured-event-copy"
-            initial={{ opacity: 0, x: 22 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.25 }}
-          >
+          </div>
+          <article className="featured-event-copy">
             <span className="event-status">
               {eventStatusLabel(event.status)}
             </span>
@@ -91,7 +77,7 @@ export default function FeaturedEvent({ event }: { event: YGEEvent }) {
                 Explore our snapshots <ArrowRight aria-hidden="true" />
               </Link>
             </div>
-          </motion.article>
+          </article>
         </div>
       </div>
     </section>

@@ -29,7 +29,7 @@ export default function Navbar() {
     <Sheet open={open} onOpenChange={setOpen}>
       <header className="editorial-nav">
         <nav aria-label="Main navigation">
-          <YGEBrandLockup priority className="editorial-brand-lockup" />
+          <YGEBrandLockup className="editorial-brand-lockup" />
           <ul className="editorial-nav-links">
             {primaryNavigation.map((item) => {
               const active =

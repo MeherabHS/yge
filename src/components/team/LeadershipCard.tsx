@@ -1,4 +1,4 @@
-import { ExternalLink } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import type { TeamMember } from "@/content/team";
 import TeamPhoto from "./TeamPhoto";
 
@@ -12,37 +12,37 @@ export default function LeadershipCard({
   const socialLinks = Object.entries(member.social ?? {}).filter(
     (entry): entry is [string, string] => Boolean(entry[1]),
   );
+  const name = member.name ?? "To be announced";
 
   return (
-    <article className="leadership-card">
+    <article className="team-leader">
       <TeamPhoto
         member={member}
         priority={priority}
-        sizes="(max-width: 620px) 92vw, (max-width: 1024px) 44vw, 360px"
+        leaves
+        className="team-leader-portrait"
+        sizes="(max-width: 620px) 92vw, (max-width: 1024px) 44vw, 400px"
       />
-      <div className="leadership-card-copy">
-        <h3>{member.name ?? "Profile pending"}</h3>
+      <div className="team-leader-copy">
+        <h3>{name}</h3>
         <p>{member.role}</p>
-        {member.bio && <p className="team-member-bio">{member.bio}</p>}
+        {member.bio && <p className="team-leader-bio">{member.bio}</p>}
         {socialLinks.length > 0 && (
-          <div
-            className="team-social-links"
-            aria-label={`${member.name ?? member.role} social profiles`}
-          >
-            {socialLinks.map(([network, href]) => {
-              return (
+          <ul className="team-social-links" aria-label={`${name} online`}>
+            {socialLinks.map(([network, href]) => (
+              <li key={network}>
                 <a
-                  key={network}
                   href={href}
                   target="_blank"
                   rel="noreferrer"
-                  aria-label={`${member.name ?? member.role} on ${network}`}
+                  aria-label={`${name} on ${network} (opens in a new tab)`}
                 >
-                  <ExternalLink aria-hidden="true" />
+                  {network}
+                  <ArrowUpRight aria-hidden="true" />
                 </a>
-              );
-            })}
-          </div>
+              </li>
+            ))}
+          </ul>
         )}
       </div>
     </article>

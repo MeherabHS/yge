@@ -7,6 +7,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Search, Download, FileText, ArrowRight, BookOpen } from "lucide-react";
 import { resources } from "@/content/resources";
+import LeafFlowField from "@/components/sections/LeafFlowField";
 
 export default function ResourcesPage() {
   const [query, setQuery] = useState("");
@@ -36,15 +37,15 @@ export default function ResourcesPage() {
     >
       {/* Editorial Hero */}
       <section
-        className="section-pad pt-36 pb-16 grain"
+        className="section-pad pt-36 pb-16 grain leaf-flow-host"
         style={{
-          backgroundColor: "var(--color-future-violet)",
+          backgroundColor: "var(--color-kingfisher)",
           color: "var(--color-paper-white)",
         }}
       >
         <div className="container-yge max-w-4xl">
           <span
-            className="font-mono text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full inline-block mb-6 font-bold"
+            className="font-label text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full inline-block mb-6 font-bold"
             style={{
               backgroundColor: "var(--color-acid-leaf)",
               color: "var(--color-forest-ink)",
@@ -66,6 +67,7 @@ export default function ResourcesPage() {
             produced by Youth for a Green Earth.
           </p>
         </div>
+        <LeafFlowField tone="light" className="is-behind" />
       </section>
 
       {/* Featured Eco Papers Feature Banner */}
@@ -85,14 +87,14 @@ export default function ResourcesPage() {
               <h3 className="font-display font-700 text-xl text-[var(--color-paper-white)]">
                 Looking for YGE Eco Papers?
               </h3>
-              <p className="font-mono text-xs text-[var(--color-muted-sage)]">
+              <p className="font-label text-xs text-[var(--color-muted-sage)]">
                 Explore our dedicated publication series &amp; issue archives.
               </p>
             </div>
           </div>
           <Link
             href="/eco-papers"
-            className="font-mono text-xs uppercase tracking-wider px-6 py-3 rounded-full font-700 transition-all hover:scale-105 inline-flex items-center gap-2"
+            className="font-label text-xs uppercase tracking-wider px-6 py-3 rounded-full font-700 transition-all hover:scale-105 inline-flex items-center gap-2"
             style={{
               backgroundColor: "var(--color-acid-leaf)",
               color: "var(--color-forest-ink)",
@@ -117,7 +119,7 @@ export default function ResourcesPage() {
               placeholder="Search toolkits, reports, materials..."
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              className="w-full pl-10 pr-4 py-3 rounded-full border border-black/20 font-body text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-future-violet)]"
+              className="w-full pl-10 pr-4 py-3 rounded-full border border-black/20 font-body text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-kingfisher)]"
             />
           </div>
 
@@ -133,7 +135,7 @@ export default function ResourcesPage() {
               <ToggleGroupItem
                 key={type}
                 value={type}
-                className="min-h-11 font-mono text-xs uppercase tracking-wider px-4 py-2 rounded-full border transition-all"
+                className="min-h-11 font-label text-xs uppercase tracking-wider px-4 py-2 rounded-full border transition-all"
               >
                 {type}
               </ToggleGroupItem>
@@ -166,10 +168,10 @@ export default function ResourcesPage() {
                 </Link>
                 <div className="space-y-4 p-8">
                   <div className="flex items-center justify-between">
-                    <span className="font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-[var(--color-future-violet)]/10 text-[var(--color-future-violet)] font-bold">
+                    <span className="font-label text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-[var(--color-kingfisher)]/10 text-[var(--color-kingfisher)] font-bold">
                       {r.type}
                     </span>
-                    <span className="font-mono text-xs text-[var(--color-muted-sage)]">
+                    <span className="font-label text-xs text-[var(--color-muted-sage)]">
                       {r.publishedDate}
                     </span>
                   </div>
@@ -177,7 +179,7 @@ export default function ResourcesPage() {
                   <h2 className="font-display font-800 text-2xl text-[var(--color-forest-ink)]">
                     {r.title}
                   </h2>
-                  <p className="font-mono text-xs text-[var(--color-muted-sage)]">
+                  <p className="font-label text-xs text-[var(--color-muted-sage)]">
                     Author: {r.author}
                   </p>
                   <p className="text-sm font-body leading-relaxed text-[var(--color-charcoal)]">
@@ -190,9 +192,9 @@ export default function ResourcesPage() {
                     <a
                       href={r.pdfPath}
                       download
-                      className="inline-flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-wider px-5 py-3 rounded-full font-700 w-full transition-all hover:scale-105"
+                      className="inline-flex items-center justify-center gap-2 font-label text-xs uppercase tracking-wider px-5 py-3 rounded-full font-700 w-full transition-all hover:scale-105"
                       style={{
-                        backgroundColor: "var(--color-future-violet)",
+                        backgroundColor: "var(--color-kingfisher)",
                         color: "var(--color-paper-white)",
                       }}
                     >
@@ -201,7 +203,7 @@ export default function ResourcesPage() {
                   ) : (
                     <button
                       disabled
-                      className="inline-flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-wider px-5 py-3 rounded-full w-full cursor-not-allowed opacity-60 border border-black/10"
+                      className="inline-flex items-center justify-center gap-2 font-label text-xs uppercase tracking-wider px-5 py-3 rounded-full w-full cursor-not-allowed opacity-60 border border-black/10"
                     >
                       <FileText size={14} /> PDF Coming Soon
                     </button>

@@ -68,7 +68,7 @@ export const teamDepartments: TeamDepartment[] = [
     name: "IT, Graphics & Creative Content",
     shortName: "Creative & Technology",
     number: "04",
-    accent: "#8B62F6",
+    accent: "#0B6E8A",
     order: 4,
   },
   {

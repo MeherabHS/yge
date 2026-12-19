@@ -50,15 +50,15 @@ export const aboutMission: AboutPurposeContent = {
     },
     {
       title: "Understanding the Impact of Climate Crises",
-      body: "The alarming rise in climate-related crises—ranging from intense weather events to rising sea levels and biodiversity loss—underscores the need for immediate and unified action. These changes do not just threaten ecosystems; they pose a direct risk to human life, health, and security. Geography itself is shifting under the strain of human impact, with once-thriving landscapes turning barren and fertile lands giving way to desertification.",
+      body: "Climate-related crises are rising: intense weather events, rising sea levels and biodiversity loss. They call for immediate and unified action. These changes threaten ecosystems, and they pose a direct risk to human life, health and security. Geography itself is shifting under the strain of human impact, with once-thriving landscapes turning barren and fertile lands giving way to desertification.",
     },
     {
       title: "Youth for a Green Earth's Role",
-      body: "Youth for a Green Earth stands at the forefront of this movement, striving to rally individuals, especially the younger generation, in the fight against these pressing challenges. We are committed to fostering a sense of ownership and urgency in people’s hearts, inspiring them to act decisively. Through education, innovation, and collaboration, we aim to equip communities with the tools and knowledge they need to combat climate and geographical changes effectively.",
+      body: "Youth for a Green Earth stands at the forefront of this movement, striving to rally individuals, especially the younger generation, in the fight against these pressing challenges. We are committed to building a sense of ownership and urgency in people, so that they act decisively. Through education, innovation, and collaboration, we aim to equip communities with the tools and knowledge they need to combat climate and geographical changes effectively.",
     },
     {
       title: "Terra-Offspring: A Call to Action",
-      body: "We see ourselves as the ‘Terra-offspring,’ born from the Earth and indebted to it for all that we have. As stewards of this planet, we must lead by example, uniting people under the common goal of restoring balance to the environment. Together, we can spark a global movement that not only addresses the root causes of environmental degradation but also nurtures a sustainable future for generations to come.",
+      body: "We see ourselves as the ‘Terra-offspring,’ born from the Earth and indebted to it for all that we have. As stewards of this planet, we must lead by example, uniting people under the common goal of restoring balance to the environment. Together, we can start a global movement that addresses the root causes of environmental degradation and builds a sustainable future for generations to come.",
     },
   ],
 };
@@ -68,15 +68,15 @@ export const aboutVision: AboutPurposeContent = {
   sections: [
     {
       title: "Empowering Youth for a Sustainable Future",
-      body: "Youth for a Green Earth aspires toward a world where each human being, particularly the young, assumes the responsibility of securing a sustainable and greener future. Our aim is ecological restoration to ensure a future whereby humanity lives in harmony with nature. By creating one global network of youthful change-makers, we aim at inspiring one united movement—the solution to environmental adversities faced by our world today.",
+      body: "Youth for a Green Earth aspires toward a world where each human being, particularly the young, assumes the responsibility of securing a sustainable and greener future. Our aim is ecological restoration to ensure a future whereby humanity lives in harmony with nature. By creating one global network of young people who act, we aim to inspire one united movement as the answer to the environmental problems our world faces today.",
     },
     {
       title: "Transforming Awareness into Action",
-      body: "Knowledge is power, but we also know that awareness is just the first step; action must be induced. As a youth-led organization, we facilitate the next generation leading from the front in combative climate change, biodiversity, and pro-sustainable practices. We offer education, innovation, and collaboration to provide resources and opportunities to transform knowledge into impactful solutions.",
+      body: "Knowledge is power, but we also know that awareness is just the first step; action must be induced. As a youth-led organization, we help the next generation lead from the front in combating climate change, protecting biodiversity and adopting sustainable practices. We offer education, innovation, and collaboration to provide resources and opportunities to transform knowledge into impactful solutions.",
     },
     {
       title: "Leading the Way to a Greener Tomorrow",
-      body: "Youth for a Green Earth was founded out of concern for the environment, with the determination to inspire real and tangible change. We work in unison toward a world where communities engage in safeguarding the Earth and conserving its resources for future generations. Our motto being “Transforming Awareness into Action,” we try to lead a global movement for environmental sustainability by making every effort count toward a healthy and green tomorrow.",
+      body: "Youth for a Green Earth was founded out of concern for the environment, with the determination to inspire real and tangible change. We work in unison toward a world where communities engage in safeguarding the Earth and conserving its resources for future generations. With our motto, “Transforming Awareness into Action,” we try to lead a global movement for environmental sustainability by making every effort count toward a healthy and green tomorrow.",
     },
   ],
 };
@@ -86,7 +86,7 @@ export const aboutThemes: AboutTheme[] = [
     number: "01",
     title: "Raising Awareness",
     summary:
-      "We make environmental and geographical challenges understandable, relevant and visible to young people and their communities.",
+      "We explain environmental and geographical challenges in terms young people and their communities can use.",
     fullDescription: aboutMission.sections[0].body,
     color: "paper",
     icon: "awareness",
@@ -95,7 +95,7 @@ export const aboutThemes: AboutTheme[] = [
     number: "02",
     title: "Understanding the Crisis",
     summary:
-      "We help young people understand how climate change affects ecosystems, health, security, livelihoods and Bangladesh’s changing landscapes.",
+      "We help young people understand how climate change affects ecosystems, health, security, livelihoods and Bangladesh’s changing land and rivers.",
     fullDescription: aboutMission.sections[1].body,
     color: "coral",
     icon: "crisis",
@@ -140,7 +140,7 @@ export const aboutTimeline: TimelineItem[] = [
     period: "2024",
     title: "Creative climate work",
     description:
-      "Photography and documentary programs bring environmental stories into view.",
+      "Photography and documentary programs put environmental stories on record.",
   },
   {
     period: "2025",
@@ -161,7 +161,7 @@ export const aboutValues: AboutValue[] = [
     number: "01",
     title: "Educate",
     description:
-      "We make environmental knowledge accessible, relevant and actionable for young people.",
+      "We make environmental knowledge easy to reach and useful to young people.",
     color: "paper",
     illustration: "book",
   },

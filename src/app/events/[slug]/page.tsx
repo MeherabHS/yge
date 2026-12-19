@@ -51,7 +51,7 @@ export default async function EventPage({
               style={{ color: "var(--color-paper-white)" }}
             />
             <p
-              className="font-mono text-sm"
+              className="font-label text-sm"
               style={{ color: "var(--color-paper-white)" }}
             >
               {event.rescheduleNotice}
@@ -66,9 +66,6 @@ export default async function EventPage({
           className={`container-yge event-hero-grid${event.image ? "" : " event-hero-solo"}`}
         >
           <div className="event-hero-copy">
-            <div className="event-hero-kicker">
-              {eventStatusLabel(event.status)} / {eventYear}
-            </div>
             <h1>
               {event.shortTitle}
               {!event.shortTitle.includes(eventYear) && (
@@ -76,6 +73,9 @@ export default async function EventPage({
               )}
             </h1>
             <p className="event-hero-tagline">{event.tagline}</p>
+            <p className="event-hero-kicker">
+              {eventStatusLabel(event.status)}
+            </p>
             {event.theme && <p className="event-hero-theme">{event.theme}</p>}
             {event.registrationStatus && (
               <p className="event-registration">

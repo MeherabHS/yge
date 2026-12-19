@@ -32,79 +32,75 @@ export const events: YGEEvent[] = [
       "Junior: Class VI–VIII · Secondary: Class IX–X · Higher Secondary: Class XI–XII · Tertiary: University undergraduate and graduate",
     registrationStatus: "closed",
     registrationUrl: "https://greengenesis2026.com/",
-    entryFee: "Varies by segment — see event details",
+    entryFee: "Varies by segment. See the event details.",
     prizePool: "BDT 1,83,000",
     segments: [
       {
         name: "Environmental Project Display",
         description:
-          "Present innovative environmental solutions and sustainability-focused projects before judges and visitors.",
+          "Present your environmental project to judges and visitors.",
         prize: "BDT 50,000",
       },
       {
         name: "Climate Science Olympiad",
         description:
-          "Test your knowledge of climate science, Earth systems, environmental issues, and global sustainability challenges.",
+          "Test your knowledge of climate science, Earth systems and environmental issues.",
         prize: "BDT 13,500",
       },
       {
         name: "Eco Decode: Problem-Solving Challenge",
         description:
-          "Collaborate with your team to develop practical solutions to real-world environmental problems.",
+          "Work with your team on practical solutions to real environmental problems.",
         prize: "BDT 20,000",
       },
       {
         name: "Climate Essay / Opinion Writing",
         description:
-          "Express your thoughts on pressing environmental issues through analytical and persuasive writing.",
+          "Make an argument about an environmental issue in an essay or opinion piece.",
         prize: "Crest + certificate from BRAC",
       },
       {
         name: "Green Journalism",
-        description:
-          "Investigate, document and report environmental stories that deserve attention and action.",
+        description: "Find, document and report an environmental story.",
         prize: "Crest + certificate from BRAC",
       },
       {
         name: "AI Art: Climate Futures",
         description:
-          "Use artificial intelligence to visualize future climate realities and environmental challenges.",
+          "Use AI image tools to picture what a changed climate could look like.",
         prize: "Crest + certificate from BRAC",
       },
       {
         name: "Environmental Reel",
-        description:
-          "Create impactful short-form video content that inspires environmental awareness and climate action.",
+        description: "Make a short video about an environmental issue.",
         prize: "BDT 30,000",
       },
       {
         name: "Nature & Climate Photography",
         description:
-          "Capture powerful stories of nature, biodiversity, climate change, and environmental conservation through your lens.",
+          "Photograph nature, wildlife and the effects of climate change.",
         prize: "BDT 40,000",
       },
       {
         name: "Poster Design",
-        description:
-          "Transform ideas into compelling visual campaigns that advocate for climate awareness and sustainability.",
+        description: "Design a poster for a climate awareness campaign.",
         prize: "Crest + certificate from BRAC",
       },
       {
         name: "Wall Magazine Exhibition",
         description:
-          "Combine creativity, research, design, and storytelling in a large-scale environmental publication.",
+          "Research, write and design a large environmental wall magazine as a team.",
         prize: "BDT 20,000",
       },
       {
         name: "Climate Oratory",
         description:
-          "Take the stage and deliver powerful speeches that inspire environmental responsibility and action.",
+          "Take the stage and give a speech on an environmental issue.",
         prize: "Crest + certificate from BRAC",
       },
       {
         name: "A Letter to Nature",
-        description:
-          "Express your connection with nature through heartfelt and meaningful writing.",
+        description: "Write a letter to nature.",
         prize: "Crest + certificate from BRAC",
       },
     ],
@@ -119,12 +115,12 @@ export const events: YGEEvent[] = [
     image: media.events.greenGenesis2026,
     coverImage: media.events.greenGenesis2026,
     description:
-      "Green Genesis is YGE's flagship annual competition — twelve segments bringing together young Bangladeshis to think, create, debate and lead on environmental issues. With a total prize pool of BDT 1,83,000, Green Genesis 2026 is the largest youth climate competition YGE has organized.",
+      "Green Genesis is YGE's flagship annual competition. Its twelve segments bring young Bangladeshis together to research, create and debate environmental issues. With a total prize pool of BDT 1,83,000, Green Genesis 2026 is the largest youth climate competition YGE has organized.",
     featured: true,
   },
   {
     slug: "global-climate-strike-2024",
-    title: "Global Climate Strike — Bangladesh",
+    title: "Global Climate Strike: Bangladesh",
     shortTitle: "Climate Strike 2024",
     tagline: "Standing together for our planet",
     status: "past",
@@ -137,14 +133,14 @@ export const events: YGEEvent[] = [
     contactEmail: "youthforagreenearth@gmail.com",
     coverImage: "/images/events/climate-strike-2024.jpg",
     description:
-      "YGE joined the global climate strike movement, mobilizing young people across Dhaka to demand urgent climate action ahead of COP29.",
+      "YGE joined the global climate strike and brought young people in Dhaka out to demand climate action ahead of COP29.",
     featured: false,
   },
   {
     slug: "little-green-artists-2025",
     title: "Little Green Artists: An Art Journey to Nature",
     shortTitle: "Little Green Artists",
-    tagline: "Art, nature and the 3Rs — for the next generation",
+    tagline: "Art, nature and the 3Rs for primary school children",
     status: "past",
     currentDate: "2025-02-17",
     venue: "Nakhalpara Hossain Ali High School",
@@ -156,7 +152,7 @@ export const events: YGEEvent[] = [
     image: "/images/stories/lga-photo-saplings.jpg",
     coverImage: "/images/events/little-green-artists.jpg",
     description:
-      "55 children from Classes 1–5 participated in an art competition and recycling workshop, learning about the 3Rs and receiving sapling distributions. Supported by Kazi Enterprise and Kaisar Foundation.",
+      "55 children from Classes 1–5 took part in an art competition and a recycling workshop on the 3Rs, and each took home a sapling. Supported by Kazi Enterprise and Kaisar Foundation.",
     featured: false,
   },
   {
@@ -174,7 +170,7 @@ export const events: YGEEvent[] = [
     contactEmail: "youthforagreenearth@gmail.com",
     coverImage: "/images/events/plastic-awareness.jpg",
     description:
-      "A community plastic-awareness campaign documented across three locations — Dhaka, Sreemangal and Khagrachari.",
+      "A community plastic-awareness campaign documented in three places: Dhaka, Sreemangal and Khagrachari.",
     featured: false,
   },
   {
@@ -192,7 +188,7 @@ export const events: YGEEvent[] = [
     contactEmail: "youthforagreenearth@gmail.com",
     coverImage: "/images/events/eid-smile.jpg",
     description:
-      "A community wellbeing initiative combining celebration with environmental awareness during Eid season.",
+      "A community event during Eid that paired the celebration with environmental awareness.",
     featured: false,
   },
 ];

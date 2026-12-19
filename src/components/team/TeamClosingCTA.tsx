@@ -5,10 +5,14 @@ import {
   PaperTexture,
   TornPaperEdge,
 } from "@/components/editorial/EditorialPrimitives";
+import LeafFlowField from "@/components/sections/LeafFlowField";
 
 export default function TeamClosingCTA() {
   return (
-    <section className="team-closing" aria-labelledby="team-closing-title">
+    <section
+      className="team-closing leaf-flow-host"
+      aria-labelledby="team-closing-title"
+    >
       <PaperTexture />
       <HalftonePattern />
       <TornPaperEdge position="top" />
@@ -20,6 +24,7 @@ export default function TeamClosingCTA() {
           Contact YGE <ArrowUpRight aria-hidden="true" />
         </Link>
       </div>
+      <LeafFlowField tone="ink" density={0.7} className="is-behind" />
     </section>
   );
 }

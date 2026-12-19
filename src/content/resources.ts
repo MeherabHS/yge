@@ -15,7 +15,7 @@ export const resources: Resource[] = [
     designer: "Md. Shahnoor Mridul",
     publishedDate: "2024",
     description:
-      "How can farms keep feeding people without exhausting the land that feeds them? This paper walks through the practices behind sustainable agriculture, from permaculture, organic farming and agroecology to vertical farming, soil health, water conservation, climate-resilient crops, community-supported agriculture, integrated pest management and precision technology. It concludes that together these methods protect soil, water and biodiversity while strengthening food security and local communities.",
+      "How can farms keep feeding people without exhausting the land that feeds them? This paper covers the practices behind sustainable agriculture: permaculture, organic farming, agroecology, vertical farming, soil health, water conservation, climate-resilient crops, community-supported agriculture, integrated pest management and precision technology. It concludes that used together, these methods protect soil, water and biodiversity and make food supplies and local communities more secure.",
     coverImage: media.ecoPapers.eco1,
     coverAlt: "Cover of Eco Paper 01 on sustainable agriculture practices",
     coverAspectRatio: "1 / 1",
@@ -31,7 +31,7 @@ export const resources: Resource[] = [
     designer: "Md. Shahnoor Mridul",
     publishedDate: "2025",
     description:
-      "Fashion is one of the world's most polluting industries, driven by fast fashion, synthetic fibres and heavy water use. This paper looks at how young people are pushing back: sharing slow-fashion and secondhand habits online, founding sustainable brands, choosing organic and next-generation materials, demanding transparency and embracing circular models like rental and repair. It also weighs the barriers of cost, greenwashing and industry resistance, and argues that youth are the agents of change who can make style and sustainability work together.",
+      "Fashion is one of the world's most polluting industries, driven by fast fashion, synthetic fibres and heavy water use. This paper looks at how young people are pushing back: sharing slow-fashion and secondhand habits online, founding sustainable brands, choosing organic and newer materials, demanding transparency and taking up rental and repair. It also weighs the barriers of cost, greenwashing and industry resistance, and argues that young people can make style and sustainability work together.",
     coverImage: media.ecoPapers.eco2,
     coverAlt: "Cover of Eco Paper 02 on eco-friendly fashion",
     coverAspectRatio: "904 / 1280",

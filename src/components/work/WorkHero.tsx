@@ -8,50 +8,28 @@ import {
   TornPaperEdge,
 } from "@/components/editorial/EditorialPrimitives";
 import { media } from "@/content/media";
+import LeafFlowField from "@/components/sections/LeafFlowField";
 
 export default function WorkHero() {
   return (
-    <section className="work-hero" aria-labelledby="work-title">
+    <section className="work-hero leaf-flow-host" aria-labelledby="work-title">
       <PaperTexture />
       <RiverContour className="work-hero-contours" />
       <div className="work-shell work-hero-grid">
         <div className="work-hero-copy">
-          <span className="section-kicker">Our work</span>
           <motion.h1
             id="work-title"
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.65 }}
+            transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
           >
-            <span>The work,</span>
-            <em>organized.</em>
+            <span>Every YGE program,</span>
+            <em>in one place.</em>
           </motion.h1>
           <p>
-            YGE turns awareness into action through climate education, youth
-            advocacy, creative media and community work across Bangladesh.
+            Climate education, youth advocacy, creative media and community work
+            across Bangladesh, with the date, place and status of each.
           </p>
-          <motion.ul
-            className="work-hero-tags"
-            initial="hidden"
-            animate="shown"
-            variants={{
-              hidden: {},
-              shown: { transition: { staggerChildren: 0.08 } },
-            }}
-            aria-label="Work focus"
-          >
-            {["Bangladesh", "Youth-led", "Climate action"].map((label) => (
-              <motion.li
-                key={label}
-                variants={{
-                  hidden: { opacity: 0, y: 10 },
-                  shown: { opacity: 1, y: 0 },
-                }}
-              >
-                {label}
-              </motion.li>
-            ))}
-          </motion.ul>
         </div>
         <motion.div
           className="work-hero-artwork"
@@ -70,13 +48,10 @@ export default function WorkHero() {
               />
             </div>
           </div>
-          <div className="work-art-labels" aria-hidden="true">
-            <span>Bangladesh</span>
-            <span>Youth-led</span>
-          </div>
         </motion.div>
       </div>
       <TornPaperEdge />
+      <LeafFlowField tone="light" className="is-behind" />
     </section>
   );
 }
