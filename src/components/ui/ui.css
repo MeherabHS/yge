@@ -107,7 +107,7 @@
   justify-content: space-between;
   gap: 12px;
   padding: 0 12px;
-  font: 700 11px/1.2 var(--font-mono);
+  font: 700 11px/1.2 var(--font-label);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   cursor: pointer;

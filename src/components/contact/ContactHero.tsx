@@ -2,6 +2,7 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import ContactEnvelope from "./ContactEnvelope";
+import LeafFlowField from "@/components/sections/LeafFlowField";
 
 export default function ContactHero() {
   const reduceMotion = useReducedMotion();
@@ -18,6 +19,7 @@ export default function ContactHero() {
           ))}
         </svg>
       </div>
+      <LeafFlowField tone="light" />
       <div className="contact-shell contact-hero-grid">
         <motion.div
           className="contact-hero-copy"
@@ -25,16 +27,16 @@ export default function ContactHero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
         >
-          <p className="contact-eyebrow">Contact YGE</p>
           <h1 id="contact-title">
-            Start with
-            <br />A <em>message.</em>
+            Write to
+            <br />
+            <em>YGE.</em>
           </h1>
           <i aria-hidden="true" />
           <p className="contact-hero-support">
-            Have an idea, question or reason
-            <br className="contact-desktop-break" /> to collaborate? Send it our
-            way.
+            An idea, a question or a plan to work
+            <br className="contact-desktop-break" /> together? Send it here and
+            we will reply by email.
           </p>
         </motion.div>
         <ContactEnvelope />

@@ -24,7 +24,7 @@ export async function generateMetadata({
   const paper = getEcoPaperBySlug((await params).slug);
   if (!paper) return { title: "Eco Paper not found" };
   return {
-    title: `${paper.title} — YGE Eco Papers`,
+    title: `${paper.title} | YGE Eco Papers`,
     description: paper.summary,
   };
 }
@@ -65,12 +65,13 @@ export default async function EcoPaperDetail({
         </nav>
         <div className="eco-detail-grid">
           <div className="eco-detail-title">
-            <span className="campaign-label">
-              Issue {paper.issueNumber} / {paper.category}
-            </span>
             <h1>{paper.title}</h1>
             <p>{paper.subtitle}</p>
             <dl>
+              <div>
+                <dt>Category</dt>
+                <dd>{paper.category}</dd>
+              </div>
               <div>
                 <dt>Authors</dt>
                 <dd>{paper.authors.join(", ")}</dd>
@@ -109,8 +110,7 @@ export default async function EcoPaperDetail({
       </header>
       <div className="eco-detail-body">
         <section>
-          <span className="section-kicker">Executive summary</span>
-          <h2>About this issue.</h2>
+          <h2>Summary</h2>
           <p>{paper.summary}</p>
           {paper.topics.length > 0 && (
             <ul className="topic-tags">
@@ -162,7 +162,6 @@ export default async function EcoPaperDetail({
       {related.length > 0 && (
         <section className="related-papers">
           <div>
-            <span className="section-kicker lime">Continue reading</span>
             <h2>Related Eco Papers</h2>
           </div>
           {related.map((item) => (

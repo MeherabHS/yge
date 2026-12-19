@@ -5,7 +5,6 @@ import {
   Manrope,
   Noto_Sans_Bengali,
   Barlow_Condensed,
-  IBM_Plex_Mono,
 } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/content/site";
@@ -13,6 +12,8 @@ import { media } from "@/content/media";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { serializeTrustedJsonLd } from "@/lib/security/json-ld";
+import { BrandReveal } from "@/components/global/BrandReveal";
+import { LeafFillButtons } from "@/components/global/LeafFillButtons";
 
 // ── Font Loading ─────────────────────────────────────────────
 const syne = Syne({
@@ -24,7 +25,7 @@ const syne = Syne({
 
 const manrope = Manrope({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700", "800"],
   variable: "--font-manrope",
   display: "swap",
 });
@@ -41,12 +42,6 @@ const barlowCondensed = Barlow_Condensed({
   weight: ["500", "600", "700"],
   style: ["normal", "italic"],
   variable: "--font-barlow-condensed",
-  display: "swap",
-});
-const ibmPlexMono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-ibm-plex-mono",
   display: "swap",
 });
 
@@ -122,7 +117,8 @@ export default async function RootLayout({
   return (
     <html
       lang="en"
-      className={`${syne.variable} ${manrope.variable} ${notoBengali.variable} ${barlowCondensed.variable} ${ibmPlexMono.variable}`}
+      suppressHydrationWarning
+      className={`${syne.variable} ${manrope.variable} ${notoBengali.variable} ${barlowCondensed.variable}`}
     >
       <body className="font-body antialiased">
         <script
@@ -133,6 +129,7 @@ export default async function RootLayout({
             __html: serializeTrustedJsonLd(organizationJsonLd),
           }}
         />
+        <BrandReveal nonce={nonce} />
         <a href="#main-content" className="skip-link">
           Skip to main content
         </a>
@@ -141,6 +138,7 @@ export default async function RootLayout({
           {children}
         </main>
         <Footer />
+        <LeafFillButtons />
       </body>
     </html>
   );

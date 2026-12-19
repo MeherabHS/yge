@@ -13,7 +13,7 @@ export const stories: Story[] = [
     readingTime: 5,
     author: "YGE Editorial Team",
     excerpt:
-      "55 children from Classes 1–5 gathered at Nakhalpara Hossain Ali High School — not for an ordinary school day, but for something they would talk about for weeks.",
+      "55 children from Classes 1–5 gathered at Nakhalpara Hossain Ali High School for a day of art, recycling and saplings that they would talk about for weeks.",
     heroImage: "/images/stories/lga-photo-saplings.jpg",
     heroAlt:
       "A large group of primary school children in blue uniforms stand on the school steps holding potted saplings, with YGE volunteers behind them.",
@@ -29,7 +29,7 @@ export const stories: Story[] = [
       },
       {
         type: "paragraph",
-        text: "The morning began with an art competition centred on nature — children were given recycled materials and invited to create whatever nature meant to them. Leaves pressed onto paper, rivers sketched in crayon, trees built from bottle caps. The room became loud with creative energy.",
+        text: "The morning began with an art competition centred on nature. Children were given recycled materials and asked to make whatever nature meant to them. Leaves pressed onto paper, rivers sketched in crayon, trees built from bottle caps. The room became loud with creative energy.",
       },
       {
         type: "paragraph",
@@ -51,7 +51,7 @@ export const stories: Story[] = [
       },
       {
         type: "paragraph",
-        text: "The afternoon shifted to a structured session on Reduce, Reuse, Recycle — taught not through lectures but through hands-on crafting with everyday waste materials. Children turned old newspapers into bags, plastic bottles into seedling planters.",
+        text: "The afternoon moved to a session on Reduce, Reuse, Recycle, taught through hands-on crafting with everyday waste instead of a lecture. Children turned old newspapers into bags, plastic bottles into seedling planters.",
       },
       {
         type: "quote",
@@ -65,7 +65,7 @@ export const stories: Story[] = [
       },
       {
         type: "paragraph",
-        text: "Each child left with a sapling — a living continuation of the day. The distribution was supported by Kazi Enterprise and Kaisar Foundation, whose partnership made the programme possible.",
+        text: "Each child left with a sapling to plant at home. The distribution was supported by Kazi Enterprise and Kaisar Foundation, whose partnership made the programme possible.",
       },
       {
         type: "image",
@@ -436,7 +436,7 @@ export const stories: Story[] = [
       },
       {
         type: "paragraph",
-        text: "The session closed by recognising student participants on stage, with gifts presented by the principal and guests alongside teachers, BRAC University representatives and the YGE team. Each handover drew applause from the hall, a small moment that said something bigger: the people on that stage see students as partners in climate action, not just an audience for it.",
+        text: "The session closed by recognising student participants on stage, with gifts presented by the principal and guests alongside teachers, BRAC University representatives and the YGE team. Each handover drew applause from the hall, a small moment that said something bigger: the people on that stage see students as partners in climate action, and not as its audience.",
       },
       {
         type: "image",
@@ -619,7 +619,7 @@ export const stories: Story[] = [
       },
       {
         type: "paragraph",
-        text: "Green Genesis was first planned for 17 and 18 July 2026. When it moved to September, it did not just change dates. It grew into a four-day national festival, with more room for competitions, exhibitions, workshops and conversations than the original two-day plan could hold.",
+        text: "Green Genesis was first planned for 17 and 18 July 2026. When it moved to September, it also grew into a four-day national festival, with more room for competitions, exhibitions, workshops and conversations than the original two-day plan could hold.",
       },
       {
         type: "paragraph",

@@ -6,9 +6,9 @@
 
 export const media = {
   // Official organization mark. The JPG is the preserved source; the WebP is
-  // a whitespace-trimmed, transparent presentation derivative for dark UI.
+  // the traced vector mark used across the site.
   brand: {
-    officialLogo: "/images/brand/yge-official-logo.webp",
+    officialLogo: "/images/brand/yge-logo.svg",
     officialLogoSource: "/images/brand/yge-official-logo.jpg",
   },
 

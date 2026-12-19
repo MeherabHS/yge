@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { TeamMember } from "@/content/team";
 import { media } from "@/content/media";
 import { TornPaperEdge } from "@/components/editorial/EditorialPrimitives";
+import LeafFlowField from "@/components/sections/LeafFlowField";
 
 export default function TeamHero({
   featuredMembers,
@@ -10,7 +11,7 @@ export default function TeamHero({
 }) {
   return (
     <section
-      className="team-hero"
+      className="team-hero leaf-flow-host"
       aria-labelledby="team-page-title"
       data-has-featured-members={featuredMembers.length > 0}
     >
@@ -26,18 +27,18 @@ export default function TeamHero({
       </div>
       <div className="team-hero-overlay" aria-hidden="true" />
       <div className="container-yge team-hero-content">
-        <p className="team-eyebrow">Our team</p>
         <h1 id="team-page-title">
           <span>The people</span>
-          <span>behind the</span>
-          <em>action.</em>
+          <span>behind</span>
+          <em>YGE.</em>
         </h1>
         <p>
-          A youth-led team organizing ideas, programs and communication for
-          environmental action.
+          The youth-led team that plans YGE programs, runs its communication and
+          builds its partnerships.
         </p>
       </div>
       <TornPaperEdge />
+      <LeafFlowField tone="light" className="is-behind" />
     </section>
   );
 }

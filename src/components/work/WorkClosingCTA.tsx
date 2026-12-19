@@ -2,21 +2,18 @@
 
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { motion } from "framer-motion";
 import {
   CampaignStamp,
   PaperTexture,
   TornPaperEdge,
 } from "@/components/editorial/EditorialPrimitives";
+import LeafFlowField from "@/components/sections/LeafFlowField";
 
 export default function WorkClosingCTA() {
   return (
-    <motion.section
-      className="work-closing"
+    <section
+      className="work-closing leaf-flow-host"
       aria-labelledby="work-closing-title"
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
     >
       <TornPaperEdge position="top" />
       <PaperTexture />
@@ -31,6 +28,7 @@ export default function WorkClosingCTA() {
         </Link>
         <CampaignStamp dark />
       </div>
-    </motion.section>
+      <LeafFlowField tone="ink" density={0.7} className="is-behind" />
+    </section>
   );
 }

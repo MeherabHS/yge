@@ -60,7 +60,7 @@ export const siteConfig: SiteConfig = {
   // ── To update the featured event shown site-wide, change this slug. ──
   featuredEventSlug: "green-genesis-2026",
   defaultMeta: {
-    title: "Youth for a Green Earth — Transforming Awareness into Action",
+    title: "Youth for a Green Earth | Transforming Awareness into Action",
     description:
       "A youth-led environmental organization in Bangladesh working through climate education, advocacy, creative expression and community action.",
     ogImage: "/images/hero/delta-collage.webp",

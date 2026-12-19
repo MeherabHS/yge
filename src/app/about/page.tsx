@@ -35,6 +35,7 @@ import {
   TapeStrip,
   TornPaperEdge,
 } from "@/components/editorial/EditorialPrimitives";
+import LeafFlowField from "@/components/sections/LeafFlowField";
 
 const valueIcons = {
   book: BookOpen,
@@ -50,35 +51,21 @@ const themeIcons = {
   future: Leaf,
 };
 
-function ThemeRow({ theme, index }: { theme: AboutTheme; index: number }) {
+function ThemeRow({ theme }: { theme: AboutTheme }) {
   const Icon = themeIcons[theme.icon];
   return (
-    <motion.article
-      className={`about-theme-row theme-${theme.color}`}
-      initial={{ opacity: 0, y: 18 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
-      transition={{ delay: index * 0.05 }}
-    >
-      <span className="about-theme-number">{theme.number}</span>
+    <article className={`about-theme-row theme-${theme.color}`}>
       <h3>{theme.title}</h3>
       <p>{theme.summary}</p>
       <Icon aria-hidden="true" />
-    </motion.article>
+    </article>
   );
 }
 
-function ValueRow({ value, index }: { value: AboutValue; index: number }) {
+function ValueRow({ value }: { value: AboutValue }) {
   const Icon = valueIcons[value.illustration];
   return (
-    <motion.article
-      initial={{ opacity: 0, x: -18 }}
-      whileInView={{ opacity: 1, x: 0 }}
-      viewport={{ once: true, amount: 0.35 }}
-      transition={{ delay: index * 0.05 }}
-      className={`about-value-row value-${value.color}`}
-    >
-      <span className="about-value-number">{value.number}</span>
+    <article className={`about-value-row value-${value.color}`}>
       <div>
         <h3>{value.title}</h3>
         <p>{value.description}</p>
@@ -86,7 +73,7 @@ function ValueRow({ value, index }: { value: AboutValue; index: number }) {
       <span className="about-value-illustration" aria-hidden="true">
         <Icon />
       </span>
-    </motion.article>
+    </article>
   );
 }
 
@@ -97,19 +84,13 @@ function TimelineRiver() {
       aria-labelledby="journey-title"
     >
       <div className="about-shell">
-        <h2 className="section-kicker" id="journey-title">
-          Our journey so far
+        <h2 className="about-section-title" id="journey-title">
+          YGE since 2024
         </h2>
         <div className="timeline-route" aria-hidden="true">
-          <motion.svg viewBox="0 0 1000 70" preserveAspectRatio="none">
-            <motion.path
-              d="M0 38C88 8 151 53 236 31S390 51 476 28 635 57 718 30 885 48 1000 18"
-              initial={{ pathLength: 0 }}
-              whileInView={{ pathLength: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 1.3 }}
-            />
-          </motion.svg>
+          <svg viewBox="0 0 1000 70" preserveAspectRatio="none">
+            <path d="M0 38C88 8 151 53 236 31S390 51 476 28 635 57 718 30 885 48 1000 18" />
+          </svg>
         </div>
         <div className="timeline-items">
           {verifiedAboutTimeline.map((item, index) => (
@@ -146,12 +127,14 @@ function TimelineRiver() {
 export default function AboutPage() {
   return (
     <div className="about-reference-page">
-      <section className="about-reference-hero" aria-labelledby="about-title">
+      <section
+        className="about-reference-hero leaf-flow-host"
+        aria-labelledby="about-title"
+      >
         <PaperTexture />
         <RiverContour />
         <div className="about-shell about-hero-grid">
           <div className="about-hero-copy">
-            <span className="section-kicker">About YGE</span>
             <motion.h1
               id="about-title"
               initial={{ opacity: 0, y: 22 }}
@@ -181,20 +164,16 @@ export default function AboutPage() {
             transition={{ duration: 0.8 }}
           >
             <DeltaCollage src={media.aboutDeltaCropped} />
-            <div className="about-hero-labels" aria-hidden="true">
-              <span>Youth-led</span>
-              <span>Since 2024</span>
-            </div>
           </motion.div>
         </div>
         <TornPaperEdge />
+        <LeafFlowField tone="forest" className="is-behind" />
       </section>
 
       <section className="about-purpose" aria-label="Mission, vision and motto">
         <RiverContour className="purpose-contours" />
         <div className="about-shell purpose-grid">
           <div className="purpose-mission">
-            <span className="purpose-label">Our mission</span>
             <h2 className="purpose-title">
               Mission
               <br />
@@ -204,19 +183,13 @@ export default function AboutPage() {
             </h2>
             <p className="purpose-statement">{aboutMissionStatement}</p>
           </div>
-          <motion.aside
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="purpose-vision"
-          >
+          <aside className="purpose-vision">
             <PaperTexture />
-            <span className="purpose-label">Our vision</span>
             <h2 className="purpose-vision-title">
-              Youth building an environmentally just future
+              Our vision: youth building an environmentally just future
             </h2>
             <p className="purpose-statement">{aboutVisionStatement}</p>
-          </motion.aside>
+          </aside>
           <div className="purpose-motto">
             <HandDrawnArrow />
             <strong>Transforming awareness into action</strong>
@@ -232,12 +205,11 @@ export default function AboutPage() {
         <PaperTexture />
         <div className="about-shell">
           <header className="about-approach-heading">
-            <span className="section-kicker">Our approach</span>
             <h2 id="approach-title">How we turn awareness into action</h2>
           </header>
           <div className="about-theme-list">
-            {verifiedAboutThemes.map((theme, index) => (
-              <ThemeRow key={theme.number} theme={theme} index={index} />
+            {verifiedAboutThemes.map((theme) => (
+              <ThemeRow key={theme.number} theme={theme} />
             ))}
           </div>
         </div>
@@ -247,10 +219,7 @@ export default function AboutPage() {
         <HalftonePattern />
         <div className="about-shell about-story-grid">
           <div className="about-story-copy">
-            <span>Our story</span>
-            <h2 id="story-title">
-              A movement built to turn awareness into action.
-            </h2>
+            <h2 id="story-title">How YGE started.</h2>
             <p>
               Youth for a Green Earth was established in Bangladesh in 2024 to
               help young people move from environmental knowledge to practical
@@ -291,11 +260,7 @@ export default function AboutPage() {
             </div>
             <div className="story-note-side">
               <CampaignStamp dark />
-              <p>
-                From awareness to action—one idea, one conversation and one
-                project at a time.
-              </p>
-              <small>— YGE COMMUNITY</small>
+              <p>One idea, one conversation and one project at a time.</p>
             </div>
           </div>
         </div>
@@ -309,12 +274,12 @@ export default function AboutPage() {
         aria-labelledby="values-title"
       >
         <div className="about-shell">
-          <h2 className="section-kicker" id="values-title">
+          <h2 className="about-section-title" id="values-title">
             What we stand for
           </h2>
           <div>
-            {aboutValues.map((value, index) => (
-              <ValueRow key={value.number} value={value} index={index} />
+            {aboutValues.map((value) => (
+              <ValueRow key={value.number} value={value} />
             ))}
           </div>
         </div>
@@ -328,10 +293,10 @@ export default function AboutPage() {
           <article>
             <ShieldCheck aria-hidden="true" />
             <div>
-              <h2>Safe spaces. Stronger together.</h2>
+              <h2>Keeping participants safe</h2>
               <p>
-                YGE is committed to the safety and wellbeing of participants in
-                its programs, especially children and young people.
+                Many people in YGE programmes are children and young people. We
+                put their safety and wellbeing first.
               </p>
               <Link href="/safeguarding">
                 Read the safeguarding draft <ArrowRight />
@@ -341,10 +306,10 @@ export default function AboutPage() {
           <article>
             <Eye aria-hidden="true" />
             <div>
-              <h2>Open. Accountable. Trusted.</h2>
+              <h2>How we handle your data</h2>
               <p>
-                Our website explains its current data practices and provides
-                direct routes for questions, corrections and requests.
+                Our privacy page says what this website collects and how to send
+                us a question, a correction or a request.
               </p>
               <Link href="/privacy">
                 Read the privacy draft <ArrowRight />
@@ -354,26 +319,24 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <motion.section
-        className="about-build-cta"
+      <section
+        className="about-build-cta leaf-flow-host"
         aria-labelledby="build-title"
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
       >
         <TornPaperEdge position="top" />
         <div className="about-shell about-build-inner">
           <h2 id="build-title">Build with us.</h2>
           <p>
-            Whether you&apos;re a student, educator, artist or changemaker,
-            there is a place for you in this movement.
+            Students, teachers, artists and schools all work with YGE. Tell us
+            what you want to do and we will find a way in.
           </p>
           <Link href="/contact" className="dark-button">
             Contact YGE <ArrowRight />
           </Link>
           <CampaignStamp dark />
         </div>
-      </motion.section>
+        <LeafFlowField tone="ink" density={0.7} className="is-behind" />
+      </section>
     </div>
   );
 }

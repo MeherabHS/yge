@@ -40,7 +40,7 @@ export default async function ResourcePage({
         <div className="container-yge">
           <Link
             href="/resources"
-            className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider mb-8 hover:opacity-75"
+            className="inline-flex items-center gap-2 font-label text-xs uppercase tracking-wider mb-8 hover:opacity-75"
             style={{ color: "var(--color-muted-sage)" }}
           >
             <ArrowLeft size={14} aria-hidden="true" /> All Resources
@@ -49,7 +49,7 @@ export default async function ResourcePage({
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-3 mb-6">
                 <span
-                  className="font-mono text-xs uppercase tracking-wider px-3 py-1 rounded-full"
+                  className="font-label text-xs uppercase tracking-wider px-3 py-1 rounded-full"
                   style={{
                     backgroundColor: "rgba(200,255,61,0.15)",
                     color: "var(--color-acid-leaf)",
@@ -58,7 +58,7 @@ export default async function ResourcePage({
                   {resource.type}
                 </span>
                 <span
-                  className="font-mono text-xs"
+                  className="font-label text-xs"
                   style={{ color: "var(--color-muted-sage)" }}
                 >
                   Published: {resource.publishedDate}
@@ -71,7 +71,7 @@ export default async function ResourcePage({
                 {resource.title}
               </h1>
               <p
-                className="font-mono text-sm mb-6"
+                className="font-label text-sm mb-6"
                 style={{ color: "var(--color-electric-teal)" }}
               >
                 Author: {resource.author}{" "}
@@ -109,7 +109,7 @@ export default async function ResourcePage({
             {resource.tags.map((tag) => (
               <span
                 key={tag}
-                className="font-mono text-xs px-3 py-1 rounded-full"
+                className="font-label text-xs px-3 py-1 rounded-full"
                 style={{
                   backgroundColor: "var(--color-mist-green)",
                   color: "var(--color-deep-moss)",
@@ -124,7 +124,7 @@ export default async function ResourcePage({
             <a
               href={resource.pdfPath}
               download
-              className="inline-flex items-center gap-2 font-mono text-sm uppercase tracking-wider px-6 py-3.5 rounded-full transition-all hover:scale-105"
+              className="inline-flex items-center gap-2 font-label text-sm uppercase tracking-wider px-6 py-3.5 rounded-full transition-all hover:scale-105"
               style={{
                 backgroundColor: "var(--color-acid-leaf)",
                 color: "var(--color-forest-ink)",
@@ -136,7 +136,7 @@ export default async function ResourcePage({
             </a>
           ) : (
             <div
-              className="inline-flex items-center gap-2 font-mono text-sm uppercase tracking-wider px-6 py-3.5 rounded-full cursor-not-allowed"
+              className="inline-flex items-center gap-2 font-label text-sm uppercase tracking-wider px-6 py-3.5 rounded-full cursor-not-allowed"
               style={{
                 backgroundColor: "rgba(158,174,163,0.15)",
                 color: "var(--color-muted-sage)",

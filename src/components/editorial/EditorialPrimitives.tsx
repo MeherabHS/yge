@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Leaf } from "lucide-react";
+import { YGELogoArt } from "@/components/global/YGELogoArt";
 
 export function PaperTexture({ className = "" }: { className?: string }) {
   return <span className={`paper-texture ${className}`} aria-hidden="true" />;
@@ -41,7 +41,7 @@ export function CampaignStamp({
       aria-hidden="true"
     >
       <span className="font-bengali">সবুজ পৃথিবীর জন্য</span>
-      <Leaf />
+      <YGELogoArt variant="emblem" falling={false} className="stamp-emblem" />
       <span className="font-bengali">আমরাই গড়ি</span>
     </span>
   );

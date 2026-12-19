@@ -3,63 +3,63 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import {
-  ArrowRight,
-  BookOpen,
-  Camera,
-  GraduationCap,
-  Leaf,
-  Megaphone,
-  Users,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { ecoPapers } from "@/content/eco-papers";
 import { getFeaturedStory } from "@/content/stories";
 import { siteConfig } from "@/content/site";
 import { media } from "@/content/media";
+import { PausableMarquee } from "@/components/global/PausableMarquee";
+import { YGELogoArt } from "@/components/global/YGELogoArt";
+import LeafFlowField from "@/components/sections/LeafFlowField";
 
 const manifesto =
   "EDUCATE  ·  ORGANIZE  ·  CREATE  ·  ADVOCATE  ·  ACT  ·  LEARN  ·  COLLABORATE  ·  RESTORE  ·  ";
 
-const posters = [
+const workAreas = [
   {
-    number: "01",
     title: "Climate Education",
-    copy: "Building environmental literacy from primary schools to universities through art, discussion and hands-on learning.",
+    copy: "Art, discussion and hands-on sessions about the environment, in primary schools and universities.",
     href: "/stories/little-green-artists-story",
-    className: "poster-education",
-    icon: BookOpen,
+    tone: "forest",
+    photo: "/images/stories/lga-photo-portrait.jpg",
+    alt: "A young student at Little Green Artists holding a sapling and a recycled craft",
+    position: "center 30%",
   },
   {
-    number: "02",
     title: "Youth Voice & Advocacy",
-    copy: "Amplifying Bangladeshi youth perspectives in local and national climate conversations.",
+    copy: "Young Bangladeshis taking their climate demands into local and national debates.",
     href: "/stories/global-climate-strike-2025",
-    className: "poster-voice",
-    icon: Megaphone,
+    tone: "river",
+    photo: "/images/stories/gcs-2025-placards.jpg",
+    alt: "Students holding placards at the Global Climate Strike 2025 in Dhaka",
+    position: "center 35%",
   },
   {
-    number: "03",
     title: "Community Action",
-    copy: "Grassroots campaigns tackling plastic pollution, waste and ecological restoration across Bangladesh.",
+    copy: "Local campaigns on plastic pollution, waste and restoration in Dhaka and beyond.",
     href: "/stories/adamjee-cantonment-3r-session",
-    className: "poster-community",
-    icon: Users,
+    tone: "coral",
+    photo: "/images/stories/acps-eco-bin-system.jpg",
+    alt: "A YGE volunteer explaining a 3R waste-sorting bin system to students",
+    position: "center 40%",
   },
   {
-    number: "04",
     title: "Creative Climate Media",
-    copy: "Documentaries, photography and storytelling that make environmental crises visible.",
+    copy: "Documentaries, photography and writing about environmental problems in Bangladesh.",
     href: "/work",
-    className: "poster-media",
-    icon: Camera,
+    tone: "teal",
+    photo: "/images/events/gallery/letters-to-nature.jpg",
+    alt: "Young people writing handwritten letters to nature at a YGE session",
+    position: "center 45%",
   },
   {
-    number: "05",
     title: "Green Campus Network",
-    copy: "Empowering young people to build more sustainable university communities.",
+    copy: "Campus ambassadors working to make their universities greener.",
     href: "/stories/green-genesis-2026-recap",
-    className: "poster-campus",
-    icon: GraduationCap,
+    tone: "kingfisher",
+    photo: "/images/stories/ambassadors-group.jpg",
+    alt: "Green Genesis campus ambassadors standing together on a university lawn",
+    position: "center 55%",
   },
 ];
 
@@ -83,37 +83,45 @@ function CampaignStamp({ light = false }: { light?: boolean }) {
       aria-label="Youth for a Green Earth campaign mark"
     >
       <span className="font-bengali">সবুজ পৃথিবীর জন্য</span>
-      <Leaf aria-hidden="true" />
-      <span className="font-bengali">আমরাই গড়ি</span>
+      <YGELogoArt variant="emblem" falling={false} className="stamp-emblem" />
+      <span className="font-bengali">আমরাই গড়ি</span>
     </div>
   );
 }
 
-function PosterIllustration({ Icon }: { Icon: typeof BookOpen }) {
+function WorkAreaCard({
+  area,
+  index,
+}: {
+  area: (typeof workAreas)[number];
+  index: number;
+}) {
+  const lead = index < 2;
   return (
-    <div className="poster-illustration" aria-hidden="true">
-      <Icon strokeWidth={1.35} />
-      <span />
-    </div>
-  );
-}
-
-function ProgramPoster({ poster }: { poster: (typeof posters)[number] }) {
-  const Icon = poster.icon;
-  return (
-    <motion.article
-      whileHover={{ y: -10, rotate: 0 }}
-      transition={{ duration: 0.25 }}
-      className={poster.className}
-    >
-      <Link href={poster.href} className="program-poster">
-        <span className="poster-number">{poster.number}</span>
-        <h3>{poster.title}</h3>
-        <p>{poster.copy}</p>
-        <PosterIllustration Icon={Icon} />
-        <span className="sr-only">Explore {poster.title}</span>
+    <article className={`work-area work-area-${area.tone}`}>
+      <Link href={area.href} className="work-area-link">
+        <div className="work-area-photo">
+          <Image
+            src={area.photo}
+            alt={area.alt}
+            fill
+            sizes={
+              lead
+                ? "(min-width: 1024px) 34vw, (min-width: 760px) 50vw, 100vw"
+                : "(min-width: 1024px) 23vw, (min-width: 760px) 50vw, 100vw"
+            }
+            style={{ objectFit: "cover", objectPosition: area.position }}
+          />
+        </div>
+        <div className="work-area-copy">
+          <h3>{area.title}</h3>
+          <p>{area.copy}</p>
+          <span className="work-area-arrow" aria-hidden="true">
+            <ArrowRight />
+          </span>
+        </div>
       </Link>
-    </motion.article>
+    </article>
   );
 }
 
@@ -159,34 +167,23 @@ export default function HomeEditorial() {
         <div className="hero-shade" aria-hidden="true" />
         <RiverContours />
         <div className="hero-copy">
-          <motion.span
-            initial={{ opacity: 0, rotate: -8, y: 12 }}
-            animate={{ opacity: 1, rotate: -6, y: 0 }}
-            className="campaign-label label-outline"
-          >
-            Since 2024
-          </motion.span>
           <motion.h1
             id="home-title"
             initial={{ opacity: 0, y: 28 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7 }}
+            transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           >
-            youth are not
-            <br /> waiting for a<br />
-            <strong>greener future.</strong>
+            Young people
+            <br /> in Bangladesh,
             <br />
-            <em>They&apos;re building it.</em>
+            <strong>building a greener future</strong>
+            <br />
+            <em>since 2024.</em>
           </motion.h1>
           <p>{siteConfig.description}</p>
           <Link href="/work" className="ink-button">
             Explore our work <ArrowRight aria-hidden="true" />
           </Link>
-        </div>
-        <div className="hero-labels" aria-hidden="true">
-          <span>Bangladesh</span>
-          <span>Youth-led</span>
-          <span>Climate action</span>
         </div>
         <div className="hero-stamp">
           <CampaignStamp />
@@ -194,30 +191,34 @@ export default function HomeEditorial() {
         <div className="torn-edge" aria-hidden="true" />
       </section>
 
-      <section className="manifesto-marquee" aria-label="Our manifesto">
-        <div className="marquee-track">
-          <span>{manifesto.repeat(4)}</span>
-          <span aria-hidden="true">{manifesto.repeat(4)}</span>
-        </div>
-      </section>
+      <PausableMarquee
+        text={manifesto}
+        repeat={4}
+        label="Our manifesto"
+        className="manifesto-marquee"
+        trackClassName="marquee-track"
+      />
 
       <section
-        className="program-spread paper-surface"
+        className="program-spread work-areas-section paper-surface"
         aria-labelledby="programs-title"
       >
+        <LeafFlowField tone="forest" />
         <div className="program-intro">
-          <span className="section-kicker">Our work</span>
           <h2 id="programs-title">
-            From classrooms
+            Five areas
             <br />
-            to communities,
+            of work.
             <br />
             <em>
-              action takes
+              All of them
               <br />
-              many forms.
+              youth-led.
             </em>
           </h2>
+          <p className="work-areas-lede">
+            Each card opens a story from one of these programs.
+          </p>
           <Link href="/work" className="text-link">
             View all programs <ArrowRight aria-hidden="true" />
           </Link>
@@ -229,21 +230,21 @@ export default function HomeEditorial() {
             <path d="M7 82c7-41 38-69 78-57 21 7 6 28-10 18-14-9 11-25 44-30M107 5l12 8-13 7" />
           </svg>
         </div>
-        <div className="poster-grid">
-          {posters.map((poster) => (
-            <ProgramPoster key={poster.number} poster={poster} />
+        <div className="work-areas">
+          {workAreas.map((area, index) => (
+            <WorkAreaCard key={area.title} area={area} index={index} />
           ))}
         </div>
       </section>
 
       <section className="eco-feature" aria-labelledby="eco-title">
         <div className="eco-halftone" aria-hidden="true" />
+        <LeafFlowField tone="light" />
         <div className="eco-copy">
-          <span className="section-kicker lime">Eco papers</span>
           <h2 id="eco-title">
-            Field notes for
+            Eco Papers,
             <br />
-            <em>a changing climate.</em>
+            <em>field notes for a changing climate.</em>
           </h2>
           <p>
             YGE&apos;s publication series brings youth research, environmental
@@ -255,9 +256,8 @@ export default function HomeEditorial() {
         </div>
         <div className="eco-covers" aria-label="Eco Paper issue index">
           {ecoPapers.map((paper, index) => (
-            <motion.article
+            <article
               key={paper.slug}
-              whileHover={{ y: -8 }}
               className={`eco-paper-entry cover-${index + 1}`}
             >
               <Link
@@ -281,7 +281,7 @@ export default function HomeEditorial() {
                 <span>{paper.title}</span>
                 <ArrowRight aria-hidden="true" />
               </Link>
-            </motion.article>
+            </article>
           ))}
         </div>
       </section>
@@ -292,24 +292,21 @@ export default function HomeEditorial() {
           aria-labelledby="stories-title"
         >
           <div className="map-column">
-            <span className="section-kicker">Stories from the field</span>
             <h2 id="stories-title">
-              Real places.
+              Stories from
               <br />
-              Real challenges.
+              the field,
               <br />
-              <em>Real youth action.</em>
+              <em>across Bangladesh.</em>
             </h2>
             <BangladeshActionMap />
             <CampaignStamp light />
           </div>
           <aside className="field-note" aria-label="Field note">
-            <span>Field note</span>
             <p>
               Environmental action begins by listening to the people who live
               closest to change.
             </p>
-            <small>— YGE FIELD TEAM</small>
           </aside>
           <article className="featured-field-story">
             <Link
@@ -327,7 +324,6 @@ export default function HomeEditorial() {
               />
             </Link>
             <div>
-              <span className="campaign-label">Feature story</span>
               <h3>{story.title}</h3>
               <p>{story.excerpt}</p>
               <Link href={`/stories/${story.slug}`} className="text-link">
@@ -339,10 +335,11 @@ export default function HomeEditorial() {
       )}
 
       <section className="join-strip" aria-labelledby="join-title">
+        <LeafFlowField tone="ink" density={0.7} />
         <h2 id="join-title">Start something with us.</h2>
         <p>
-          Be part of a nationwide youth movement for climate justice and a
-          greener Bangladesh.
+          Planning a school session, a campaign or a collaboration? Write to us
+          and the team will reply.
         </p>
         <Link href="/contact" className="dark-button">
           Contact YGE <ArrowRight aria-hidden="true" />

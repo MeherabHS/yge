@@ -15,28 +15,15 @@ export default function Footer() {
       <div className="yf-body">
         <div className="yf-brand">
           <div className="yf-brand-lockup">
-            <YGELogo
-              className="yf-logo"
-              sizes="(min-width: 1100px) 112px, 92px"
-            />
+            <YGELogo className="yf-logo" />
             <span className="yf-brand-name">Youth for a Green Earth</span>
           </div>
-          <ul className="yf-tags" aria-label="About YGE">
-            <li className="yf-tag yf-tag-solid">Bangladesh</li>
-            <li className="yf-tag">Youth-led</li>
-            <li className="yf-tag yf-tag-ink">Climate action</li>
-          </ul>
         </div>
 
         <nav className="yf-columns" aria-label="Footer navigation">
-          {footerColumns.map((column, index) => (
+          {footerColumns.map((column) => (
             <div key={column.heading} className="yf-column">
-              <h2>
-                <span aria-hidden="true">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                {column.heading}
-              </h2>
+              <h2>{column.heading}</h2>
               <ul>
                 {column.links.map((link) => (
                   <li key={`${column.heading}-${link.href}`}>
@@ -47,12 +34,7 @@ export default function Footer() {
             </div>
           ))}
           <div className="yf-column yf-follow">
-            <h2>
-              <span aria-hidden="true">
-                {String(footerColumns.length + 1).padStart(2, "0")}
-              </span>
-              Connect
-            </h2>
+            <h2>Connect</h2>
             <ul>
               <li>
                 <Link href={primaryCta.href}>{primaryCta.label}</Link>

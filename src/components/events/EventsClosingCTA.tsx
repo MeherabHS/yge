@@ -5,6 +5,7 @@ import {
   PaperTexture,
   TornPaperEdge,
 } from "@/components/editorial/EditorialPrimitives";
+import LeafFlowField from "@/components/sections/LeafFlowField";
 
 export default function EventsClosingCTA({
   nextEvent,
@@ -14,7 +15,10 @@ export default function EventsClosingCTA({
   const href = nextEvent ? `/events/${nextEvent.slug}` : "/contact";
 
   return (
-    <section className="events-closing" aria-labelledby="events-closing-title">
+    <section
+      className="events-closing leaf-flow-host"
+      aria-labelledby="events-closing-title"
+    >
       <PaperTexture />
       <TornPaperEdge position="top" />
       <div className="events-shell events-closing-grid">
@@ -26,6 +30,7 @@ export default function EventsClosingCTA({
           <ArrowUpRight aria-hidden="true" />
         </Link>
       </div>
+      <LeafFlowField tone="ink" density={0.7} className="is-behind" />
     </section>
   );
 }

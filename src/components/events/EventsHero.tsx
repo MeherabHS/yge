@@ -1,6 +1,7 @@
 import type { PublicEventGalleryPhoto } from "@/content/event-gallery";
 import { PaperTexture } from "@/components/editorial/EditorialPrimitives";
 import EventsHeroCollage from "./EventsHeroCollage";
+import LeafFlowField from "@/components/sections/LeafFlowField";
 
 export default function EventsHero({
   photos,
@@ -9,7 +10,7 @@ export default function EventsHero({
 }) {
   return (
     <section
-      className="events-gallery-hero"
+      className="events-gallery-hero leaf-flow-host"
       aria-labelledby="events-page-title"
     >
       <PaperTexture />
@@ -41,6 +42,7 @@ export default function EventsHero({
         </div>
         <EventsHeroCollage photos={photos} />
       </div>
+      <LeafFlowField tone="light" className="is-behind" />
     </section>
   );
 }

@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import ContactHero from "@/components/contact/ContactHero";
 import ContactForm from "@/components/contact/ContactForm";
 import DirectLineCard from "@/components/contact/DirectLineCard";
-import ContactFieldNote from "@/components/contact/ContactFieldNote";
-import ContactClosingCTA from "@/components/contact/ContactClosingCTA";
 
 export const metadata: Metadata = {
   title: { absolute: "Contact YGE | Youth for a Green Earth" },
@@ -25,8 +23,6 @@ export default function ContactPage() {
           <DirectLineCard />
         </div>
       </section>
-      <ContactFieldNote />
-      <ContactClosingCTA />
     </div>
   );
 }

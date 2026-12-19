@@ -15,7 +15,7 @@ export const ecoPapers: EcoPaper[] = [
     subtitle:
       "Enhancing food security and environmental stewardship through eco-friendly farming techniques",
     summary:
-      "How can farms keep feeding people without exhausting the land that feeds them? This paper walks through the practices behind sustainable agriculture, from permaculture, organic farming and agroecology to vertical farming, soil health, water conservation, climate-resilient crops, community-supported agriculture, integrated pest management and precision technology. It concludes that together these methods protect soil, water and biodiversity while strengthening food security and local communities.",
+      "How can farms keep feeding people without exhausting the land that feeds them? This paper covers the practices behind sustainable agriculture: permaculture, organic farming, agroecology, vertical farming, soil health, water conservation, climate-resilient crops, community-supported agriculture, integrated pest management and precision technology. It concludes that used together, these methods protect soil, water and biodiversity and make food supplies and local communities more secure.",
     publicationDate: "2024",
     category: "Environmental Research",
     documentUrl: "/pdfs/eco-paper-01-sustainable-agriculture.pdf",
@@ -51,7 +51,7 @@ export const ecoPapers: EcoPaper[] = [
     title: "Eco-Friendly Fashion",
     subtitle: "Can youth revive sustainable clothing practices?",
     summary:
-      "Fashion is one of the world's most polluting industries, driven by fast fashion, synthetic fibres and heavy water use. This paper looks at how young people are pushing back: sharing slow-fashion and secondhand habits online, founding sustainable brands, choosing organic and next-generation materials, demanding transparency and embracing circular models like rental and repair. It also weighs the barriers of cost, greenwashing and industry resistance, and argues that youth are the agents of change who can make style and sustainability work together.",
+      "Fashion is one of the world's most polluting industries, driven by fast fashion, synthetic fibres and heavy water use. This paper looks at how young people are pushing back: sharing slow-fashion and secondhand habits online, founding sustainable brands, choosing organic and newer materials, demanding transparency and taking up rental and repair. It also weighs the barriers of cost, greenwashing and industry resistance, and argues that young people can make style and sustainability work together.",
     publicationDate: "2025",
     category: "Environmental Research",
     documentUrl: "/pdfs/eco-paper-02-eco-friendly-fashion.pdf",
