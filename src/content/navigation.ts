@@ -44,7 +44,6 @@ export const footerColumns: FooterColumn[] = [
         label: "Little Green Artists",
         href: "/stories/little-green-artists-story",
       },
-      { label: "Eco Papers", href: "/eco-papers" },
       { label: "All Programs", href: "/work" },
     ],
   },

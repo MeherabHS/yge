@@ -1,7 +1,10 @@
+import { LeafFillText } from "@/components/global/LeafFillText";
+import LeafFlowField from "@/components/sections/LeafFlowField";
+
 export default function StoriesMasthead() {
   return (
     <section
-      className="stories-masthead stories-masthead-video"
+      className="stories-masthead stories-masthead-video leaf-flow-host"
       aria-labelledby="stories-page-title"
     >
       {/* Decorative background loop: muted, no controls, text sits on top. */}
@@ -26,19 +29,24 @@ export default function StoriesMasthead() {
       <span className="stories-masthead-shade" aria-hidden="true" />
 
       <div className="stories-masthead-copy">
-        <p className="stories-eyebrow">Our Stories</p>
-        <h1 id="stories-page-title">
+        <LeafFillText
+          as="h1"
+          id="stories-page-title"
+          palette="paper"
+          accent="coral"
+        >
           Stories of youth{" "}
-          <span className="stories-heading-tail">
+          <span className="stories-heading-tail" data-leaf-accent>
             <em>in action.</em>
           </span>
-        </h1>
+        </LeafFillText>
         <span className="stories-title-rule" aria-hidden="true" />
         <p className="stories-deck">
-          Stories, field observations, project documentations and campaign
-          reports from YGE teams across Bangladesh.
+          Field reports, event recaps and campaign stories from YGE teams across
+          Bangladesh.
         </p>
       </div>
+      <LeafFlowField tone="light" className="is-behind" />
     </section>
   );
 }

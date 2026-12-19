@@ -5,7 +5,10 @@ import {
   TornPaperEdge,
 } from "@/components/editorial/EditorialPrimitives";
 import LeadershipCard from "./LeadershipCard";
-import TeamMemberCard from "./TeamMemberCard";
+import TeamRoster from "./TeamRoster";
+
+/** Accents dark enough that text on them must be light. */
+const lightInkAccents = new Set(["#315FFF", "#0B6E8A"]);
 
 interface TeamDepartmentSectionProps {
   department: TeamDepartment;
@@ -17,7 +20,13 @@ export default function TeamDepartmentSection({
   members,
 }: TeamDepartmentSectionProps) {
   const isLeadership = department.id === "leadership";
-  const style = { "--team-accent": department.accent } as CSSProperties;
+  const style = {
+    "--team-accent": department.accent,
+    "--team-accent-ink": lightInkAccents.has(department.accent.toUpperCase())
+      ? "var(--color-paper-white)"
+      : "var(--color-forest-ink)",
+  } as CSSProperties;
+  const count = `${members.length} ${members.length === 1 ? "person" : "people"}`;
 
   return (
     <section
@@ -29,26 +38,23 @@ export default function TeamDepartmentSection({
       {isLeadership && <PaperTexture />}
       <div className="team-shell team-department-grid">
         <header className="team-department-heading">
-          <p>
-            <span>{department.number}</span>
-            <i aria-hidden="true" />
-          </p>
           <h2 id={`team-department-${department.id}`}>{department.name}</h2>
-          {department.description && <div>{department.description}</div>}
+          <p className="team-department-count">{count}</p>
+          {department.description && <p>{department.description}</p>}
         </header>
-        <div className={isLeadership ? "leadership-grid" : "team-members-grid"}>
-          {members.map((member, index) =>
-            isLeadership ? (
+        {isLeadership ? (
+          <div className="team-leaders">
+            {members.map((member, index) => (
               <LeadershipCard
                 key={member.id}
                 member={member}
                 priority={index === 0}
               />
-            ) : (
-              <TeamMemberCard key={member.id} member={member} />
-            ),
-          )}
-        </div>
+            ))}
+          </div>
+        ) : (
+          <TeamRoster members={members} />
+        )}
       </div>
     </section>
   );

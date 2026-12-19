@@ -12,6 +12,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import LeafFlowField from "@/components/sections/LeafFlowField";
 
 export default function EcoPapersArchive() {
   const [category, setCategory] = useState("All");
@@ -33,11 +34,8 @@ export default function EcoPapersArchive() {
 
   return (
     <div className="eco-archive">
-      <section className="eco-archive-hero">
+      <section className="eco-archive-hero leaf-flow-host">
         <div>
-          <span className="section-kicker lime">
-            Independent youth publishing
-          </span>
           <h1>
             Eco
             <br />
@@ -62,13 +60,12 @@ export default function EcoPapersArchive() {
               sizes="(min-width: 1024px) 340px, (min-width: 768px) 42vw, 78vw"
               className="object-contain"
             />
-            <span>Featured issue / {featured.issueNumber}</span>
           </Link>
         )}
+        <LeafFlowField tone="light" className="is-behind" />
       </section>
       <section className="archive-index" aria-labelledby="archive-title">
         <div className="archive-heading">
-          <span className="section-kicker">Publication archive</span>
           <h2 id="archive-title">Browse the issues.</h2>
         </div>
         <div className="archive-filters">

@@ -106,17 +106,16 @@ export default function WorkArchivePage({ programs }: { programs: Program[] }) {
     >
       <div className="work-shell work-archive-intro">
         <div>
-          <span className="section-kicker">Program archive</span>
           <h2 id="program-archive-title">
-            Ideas become <em>action</em> here.
+            The program <em>archive.</em>
           </h2>
         </div>
         <div>
           <p>
-            Browse YGE’s documented programs across education, advocacy, campus
-            life, community engagement, publishing and creative media.
+            Search and filter every documented YGE program by category, year,
+            location and status.
           </p>
-          <strong>{String(programs.length).padStart(2, "0")}</strong>
+          <strong>{programs.length}</strong>
           <span>documented programs</span>
         </div>
       </div>

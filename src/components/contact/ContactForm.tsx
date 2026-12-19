@@ -240,7 +240,7 @@ export default function ContactForm() {
       <div className="contact-paper-texture" aria-hidden="true" />
       <span className="contact-form-tape" aria-hidden="true" />
       <div className="contact-form-heading">
-        <h2>Write to us.</h2>
+        <h2>Your message</h2>
         <i aria-hidden="true" />
       </div>
 

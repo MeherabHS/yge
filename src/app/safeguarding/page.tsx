@@ -17,7 +17,7 @@ export default function SafeguardingPage() {
       >
         <div className="container-yge max-w-3xl">
           <p
-            className="font-mono text-xs uppercase tracking-widest mb-6"
+            className="font-label text-xs uppercase tracking-widest mb-6"
             style={{ color: "var(--color-muted-sage)" }}
           >
             Policy
@@ -29,10 +29,10 @@ export default function SafeguardingPage() {
             Safeguarding &amp; Child Protection
           </h1>
           <p
-            className="font-mono text-xs"
+            className="font-label text-xs"
             style={{ color: "var(--color-muted-sage)" }}
           >
-            Draft — requires YGE review and approval before publication
+            Draft: YGE must review and approve this page before publication
           </p>
         </div>
       </section>
@@ -47,7 +47,7 @@ export default function SafeguardingPage() {
             }}
           >
             <p
-              className="font-mono text-xs font-700"
+              className="font-label text-xs font-700"
               style={{ color: "var(--color-climate-coral)" }}
             >
               IMPORTANT: DRAFT NOTICE
@@ -119,7 +119,7 @@ export default function SafeguardingPage() {
           </p>
 
           <p
-            className="font-mono text-xs mt-12"
+            className="font-label text-xs mt-12"
             style={{ color: "var(--color-muted-sage)" }}
           >
             Last reviewed: Draft. Pending YGE approval.

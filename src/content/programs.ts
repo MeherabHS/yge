@@ -19,9 +19,9 @@ export const programs: Program[] = [
     markerAlt: "Green Genesis 2026 winners on stage at BRAC University",
     markerPosition: "center",
     summary:
-      "YGE's school and campus programme, built with BRAC University's C3ER and Outreach Team. It ran 3R sessions in schools, trained a network of campus ambassadors and culminated in Green Genesis 2026 (8–11 September 2026), which brought around 3,000 students from 100 institutions to BRAC University for 12 competition segments.",
+      "YGE's school and campus program, built with BRAC University's C3ER and Outreach Team. It ran 3R sessions in schools, trained a network of campus ambassadors and ended with Green Genesis 2026 (8–11 September 2026), which brought around 3,000 students from 100 institutions to BRAC University for 12 competition segments.",
     problem:
-      "Bangladesh's universities produce thousands of graduates who enter society with little formal environmental literacy. Without structured programs, campuses become sites of resource overuse rather than models of sustainability.",
+      "Bangladesh's universities produce thousands of graduates who enter society with little formal environmental literacy. Without structured programs, campuses waste resources instead of setting an example.",
     response:
       "YGE partners with university clubs and student unions to run workshops, establish green committees, design campus audit tools and connect student leaders with each other and with expert mentors.",
     activities: [
@@ -60,11 +60,11 @@ export const programs: Program[] = [
     markerAlt: "Little Green Artists participants holding their saplings",
     markerPosition: "center",
     summary:
-      "55 children from Classes 1–5 participated in a day-long art competition and environmental workshop, discovering the 3Rs through recycling crafts, creative art and sapling distribution.",
+      "55 children from Classes 1–5 took part in a day-long art competition and environmental workshop. They learned the 3Rs through recycling crafts and art, and each went home with a sapling.",
     problem:
       "Young children rarely encounter structured environmental education in schools. Without early engagement, the next generation may grow up disconnected from the nature they will one day inherit.",
     response:
-      "YGE designed a joyful, activity-centred day with art competitions, recycling craft demonstrations and interactive 3R education, culminating in sapling distribution that children took home.",
+      "YGE planned a day of activities: an art competition, recycling craft demonstrations and hands-on 3R lessons. It ended with a sapling for every child to take home.",
     activities: [
       "Art competition on nature themes",
       "Recycling craft workshops",
@@ -101,11 +101,11 @@ export const programs: Program[] = [
       "Editorial illustration of a discarded plastic bottle disrupted by river currents",
     markerPosition: "center",
     summary:
-      "A multi-location community campaign to raise awareness about plastic pollution and its effects on Bangladesh's ecosystems, rivers and coastal environments.",
+      "A community campaign in three places about plastic pollution and what it does to Bangladesh's rivers, coasts and ecosystems.",
     problem:
-      "Single-use plastic waste is choking Bangladesh's waterways and communities. Urban and rural populations often lack accessible information about alternatives and the scale of the crisis.",
+      "Single-use plastic is clogging Bangladesh's waterways and neighbourhoods. People in cities and villages often have little information about alternatives or how big the problem is.",
     response:
-      "YGE deployed volunteer teams across three distinct locations — urban Dhaka, the tea-country hills of Sreemangal and the Chittagong Hill Tracts — to run community awareness sessions.",
+      "YGE sent volunteer teams to three places, urban Dhaka, the tea-country hills of Sreemangal and the Chittagong Hill Tracts, to run community awareness sessions.",
     activities: [
       "Community awareness sessions",
       "Cleanup demonstrations",
@@ -115,7 +115,7 @@ export const programs: Program[] = [
     outputs: [
       "Three documented locations: Dhaka, Sreemangal, Khagrachari",
       "Community awareness sessions delivered",
-      "Multi-context documentation produced",
+      "Documentation from all three places",
     ],
     gallery: ["/images/programs/pa-1.jpg", "/images/programs/pa-2.jpg"],
     partnerSlugs: [],
@@ -141,11 +141,11 @@ export const programs: Program[] = [
       "Editorial illustration of a handmade megaphone, a blank demand sheet and youth advocacy marks",
     markerPosition: "center",
     summary:
-      "A structured advocacy exercise in which YGE youth researchers documented and articulated the climate demands of young Bangladeshis ahead of the COP29 negotiations.",
+      "YGE youth researchers recorded and wrote down the climate demands of young Bangladeshis ahead of the COP29 negotiations.",
     problem:
       "Bangladesh is among the most climate-vulnerable countries on Earth, yet young Bangladeshis are rarely heard at global climate negotiations.",
     response:
-      "YGE organized research sessions, structured discussions and written submissions to compile and amplify youth climate demands from a Bangladesh perspective.",
+      "YGE organized research sessions, discussions and written submissions to collect youth climate demands from Bangladesh and make them heard.",
     activities: [
       "Youth research sessions on Bangladesh climate vulnerabilities",
       "Structured demand-drafting workshops",
@@ -177,9 +177,9 @@ export const programs: Program[] = [
       "Editorial illustration of an open book becoming a river with an emerging seedling",
     markerPosition: "center",
     summary:
-      "Future Bangladesh is YGE's flagship education and vision program — developing environmental literacy resources, discussion guides and creative exercises that help young people imagine sustainable futures for their country.",
+      "Future Bangladesh is YGE's flagship education program. It develops environmental literacy resources, discussion guides and creative exercises that help young people picture a sustainable future for their country.",
     problem:
-      "Young people need both knowledge and imagination to engage seriously with environmental futures. Most educational resources do not connect local Bangladesh contexts with global climate science.",
+      "Young people need knowledge and imagination to think seriously about the environment's future. Most teaching materials do not connect what happens in Bangladesh with global climate science.",
     response:
       "YGE is developing a curriculum framework, running workshops and producing Eco Papers and educational materials tailored to Bangladesh's environmental geography and challenges.",
     activities: [
@@ -213,11 +213,11 @@ export const programs: Program[] = [
       "Editorial illustration of a camera frame containing a leaf and river landscape",
     markerPosition: "center",
     summary:
-      "A creative photography and storytelling initiative inviting YGE members to document Bangladesh's natural environments — rivers, forests, wetlands — and share them as climate stories.",
+      "A photography and storytelling project that asked YGE members to photograph Bangladesh's rivers, forests and wetlands and share them as climate stories.",
     problem:
-      "Environmental photography in Bangladesh is underrepresented in youth media. Young people lack accessible platforms to tell environmental stories through visual art.",
+      "Youth media in Bangladesh carries little environmental photography. Young people have few places to publish environmental stories told in pictures.",
     response:
-      "YGE launched a structured photography challenge encouraging participants to document environmental change and natural beauty, framing images as climate advocacy.",
+      "YGE ran a photography challenge that asked participants to document environmental change and natural beauty, and presented the photographs as climate advocacy.",
     activities: [
       "Photography brief and challenge launch",
       "Submission and community gallery",
@@ -253,9 +253,9 @@ export const programs: Program[] = [
     summary:
       "Two YGE documentary films: Echoes of Survival: The Climate Refugees of Kamlapur, and Breathing Life Back Into Bangladesh: Let's Clear the Skies Together, on Dhaka's air quality.",
     problem:
-      "The visual story of Bangladesh's environmental crisis is rarely told in formats accessible to young audiences. Academic or development-sector reports fail to reach the people most affected.",
+      "Bangladesh's environmental crisis is rarely shown in a form young audiences watch. Academic and development-sector reports do not reach the people most affected.",
     response:
-      "YGE commissioned and supported short documentary films in Bangla and English, combining compelling visuals with rigorous environmental storytelling.",
+      "YGE commissioned and supported short documentary films in Bangla and English, built on careful environmental reporting.",
     activities: [
       "Documentary production and direction",
       "Community screening events",
@@ -294,9 +294,9 @@ export const programs: Program[] = [
     summary:
       "YGE's open-access publication series, written by the YGE Editorial Team. Eco Paper 01, Sustainable Agriculture Practices (2024), and Eco Paper 02, Eco-Friendly Fashion (2025), are free to read online.",
     problem:
-      "Young researchers in Bangladesh produce valuable environmental analysis that rarely reaches a public audience. Academic publication barriers and paywalls prevent knowledge from circulating.",
+      "Young researchers in Bangladesh write useful environmental analysis that rarely reaches the public. Academic publishing barriers and paywalls keep it out of sight.",
     response:
-      "YGE publishes open-access Eco Papers that are freely downloadable, designed for readability and circulated through digital and community channels.",
+      "YGE publishes Eco Papers open access. They are free to download, written to be read easily and shared online and in communities.",
     activities: [
       "Call for submissions",
       "Editorial review and design",
@@ -328,11 +328,11 @@ export const programs: Program[] = [
       "Editorial illustration of a crescent, a seedling and abstract community shapes",
     markerPosition: "center",
     summary:
-      "A community wellbeing initiative combining Eid celebration with environmental awareness, bringing YGE volunteers into communities to share both festive joy and environmental messages.",
+      "A community event during Eid. YGE volunteers visited communities to share the celebration and talk about the environment.",
     problem:
-      "Community festivals often generate significant waste and resource use. YGE saw an opportunity to combine celebration with environmental messaging in a culturally resonant way.",
+      "Community festivals often create a lot of waste. YGE used Eid, a festival everyone shares, to talk about it.",
     response:
-      "YGE volunteers organized community engagement during the Eid season, combining goodwill activities with environmental education and clean-up actions.",
+      "YGE volunteers organized goodwill visits during Eid, with environmental lessons and clean-ups.",
     activities: [
       "Community goodwill visits",
       "Environmental awareness conversations",

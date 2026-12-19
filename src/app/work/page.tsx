@@ -12,12 +12,12 @@ import WorkClosingCTA from "@/components/work/WorkClosingCTA";
 import { serializeTrustedJsonLd } from "@/lib/security/json-ld";
 
 export const metadata: Metadata = {
-  title: "Our Work — Youth Climate Programs in Bangladesh",
+  title: "Our Work | Youth Climate Programs in Bangladesh",
   description:
     "Explore Youth for a Green Earth programs across climate education, advocacy, campus action, community engagement, publications and creative media.",
   alternates: { canonical: "/work" },
   openGraph: {
-    title: "Our Work — Youth for a Green Earth",
+    title: "Our Work | Youth for a Green Earth",
     description:
       "A searchable archive of YGE youth climate programs and the featured Green Genesis 2026 event.",
     url: "/work",
