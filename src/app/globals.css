@@ -9136,3 +9136,31 @@ a {
 .leaf-flow-field.is-behind {
   z-index: -1;
 }
+
+/* ── Text that fills with leaves (LeafFillText) ─────────────
+   While the leaves run, the letters are outlines the leaves fill. */
+.leaf-fill-text {
+  position: relative;
+}
+.leaf-fill-text-inner {
+  position: relative;
+  z-index: 1;
+}
+.leaf-fill-text-canvas {
+  position: absolute;
+  max-width: none;
+  pointer-events: none;
+}
+.leaf-fill-text[data-leaves] .leaf-fill-text-inner,
+.leaf-fill-text[data-leaves] .leaf-fill-text-inner * {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+}
+.leaf-fill-text[data-leaves]:not(.yf-wordmark) .leaf-fill-text-inner {
+  -webkit-text-stroke: 1px rgba(250, 248, 241, 0.5);
+}
+.leaf-fill-text[data-leaves]:not(.yf-wordmark) [data-leaf-accent],
+.leaf-fill-text[data-leaves]:not(.yf-wordmark) [data-leaf-accent] * {
+  -webkit-text-stroke: 1px rgba(255, 91, 85, 0.7);
+}

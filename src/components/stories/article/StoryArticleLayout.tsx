@@ -6,6 +6,7 @@ import { formatDate, readingTimeLabel } from "@/lib/utils";
 import ArticleGallery from "./ArticleGallery";
 import ArticleMetadataRail from "./ArticleMetadataRail";
 import ArticleProse from "./ArticleProse";
+import { LeafFillText } from "@/components/global/LeafFillText";
 
 interface StoryArticleLayoutProps {
   story: Story;
@@ -29,7 +30,9 @@ export default function StoryArticleLayout({
           {story.type && (
             <span className="story-header-category">{story.type}</span>
           )}
-          <h1>{story.title}</h1>
+          <LeafFillText as="h1" palette="paper">
+            {story.title}
+          </LeafFillText>
           <div className="story-header-meta">
             {story.date && (
               <time dateTime={story.date}>{formatDate(story.date)}</time>
