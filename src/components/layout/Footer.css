@@ -145,9 +145,15 @@
   -webkit-text-stroke: 1.5px rgba(242, 239, 231, 0.22);
   user-select: none;
 }
-.yf-wordmark span {
+.yf-wordmark-green {
   color: var(--color-acid-leaf);
   -webkit-text-stroke: 0;
+}
+.yf-wordmark[data-leaves] .leaf-fill-text-inner {
+  -webkit-text-stroke: 1.5px rgba(242, 239, 231, 0.32);
+}
+.yf-wordmark[data-leaves] .yf-wordmark-green {
+  -webkit-text-stroke: 1.5px var(--color-acid-leaf);
 }
 
 /* ── Meta row ────────────────────────────────────────────── */

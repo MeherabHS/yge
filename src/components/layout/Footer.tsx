@@ -3,6 +3,7 @@ import { ArrowUp, ArrowUpRight } from "lucide-react";
 import { footerColumns, primaryCta } from "@/content/navigation";
 import { siteConfig } from "@/content/site";
 import { YGELogo } from "@/components/global/YGELogo";
+import { LeafFillText } from "@/components/global/LeafFillText";
 import "./Footer.css";
 
 export default function Footer() {
@@ -62,9 +63,19 @@ export default function Footer() {
         </nav>
       </div>
 
-      <p className="yf-wordmark" aria-hidden="true">
-        Youth for a <span>Green</span> Earth
-      </p>
+      <LeafFillText
+        as="p"
+        className="yf-wordmark"
+        palette="forest"
+        accent="acid"
+        aria-hidden
+      >
+        Youth for a{" "}
+        <span className="yf-wordmark-green" data-leaf-accent>
+          Green
+        </span>{" "}
+        Earth
+      </LeafFillText>
 
       <div className="yf-meta">
         <span>
